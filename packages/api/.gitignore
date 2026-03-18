@@ -1,0 +1,7 @@
+node_modules
+.DS_Store
+development.env
+lib/
+production.env
+./.nyc_output
+./coverage
